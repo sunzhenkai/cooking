@@ -5,7 +5,7 @@ import java.net.InetSocketAddress;
 import java.net.Socket;
 
 public class TestNet {
-    private static final String SERVER_ADDRESS = "10.120.34.247";
+    private static final String SERVER_ADDRESS = "192.0.2.1";
     private static final int TCP_SERVER_PORT = 8380;
 
     public static boolean hostAvailabilityCheck() {

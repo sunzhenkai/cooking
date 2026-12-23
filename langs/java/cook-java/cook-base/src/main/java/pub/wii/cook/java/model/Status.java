@@ -1,9 +1,3 @@
-/*
- * Copyright (c) 2020. XiaoMi Inc. All Rights Reserved.
- * Authors: Sun Zhenkai <sunzhenkai@xiaomi.com>.
- * Created on 2020/5/13 19:19:47.
- */
-
 package pub.wii.cook.java.model;
 
 public enum Status {
